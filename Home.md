@@ -4,5 +4,5 @@ You can find specific function documentation below:
 
 | function name |
 |---------------|
-|[sheer();](example.com)|
+|[sheer();](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/Sheer();)|
 |[sheerUntillMarker();](example.com)|
