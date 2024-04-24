@@ -29,7 +29,7 @@ int main()
    expStr save;
    
    myStr.append("98749hello");
-   myStr.sheer(myStr, save, 0, 5);
+   myStr.sheer(save, 0, 5);
    
    std::cout << myStr << std::endl;
    std::cout << save << std::endl;
