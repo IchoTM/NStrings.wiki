@@ -5,7 +5,7 @@
 The syntax is:
 ```c++
 
-expStrObj.sheerUntilMarker()string s, char m, int star, bool remMar;
+expStrObj.sheerUntilMarker(string s, char m, int star, bool remMar);
 
 ```
 
