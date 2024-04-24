@@ -16,7 +16,6 @@ expStrObj.sheerUntilMarker(string s, char m, int star, bool remMar);
 | star | int value indicate the index that the `sheer();` method should start at |
 | remMar | bool value indicating if the marking character should be deleted after the sheer|
 
-
 ### Example: 
 ```c++
 #include "expStr.h"
