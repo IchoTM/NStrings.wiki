@@ -21,6 +21,11 @@ expStrObj.sheer(string s, int star, int amt);
 #include "expStr.h"
 #include <iostream>
 
+/*output of the code below:
+* hello
+* 987489
+*/
+
 using namesapce std;
 
 int main()
@@ -35,9 +40,4 @@ int main()
    std::cout << save << std::endl;
    return 0;
 }
-```
-output:
-```
-hello
-98749
 ```
