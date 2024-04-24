@@ -15,7 +15,6 @@ expStrObj.sheer(string s, int star, int amt);
 | star | int value indicate the index that the `sheer();` method should start at |
 | amt | int value representing how many characters from the starting position should be sheered |
 
-
 ### Example: 
 ```c++
 #include "expStr.h"
