@@ -8,3 +8,4 @@ You can find specific function documentation below:
 |---------------|
 |[sheer()](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/Sheer())|
 |[sheerUntillMarker()](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/SheerUntilMarker())|
+|[autoForm()](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/AutoForm())|
