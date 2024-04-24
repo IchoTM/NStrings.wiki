@@ -5,13 +5,12 @@
 The syntax is:
 ```c++
 
-advStrObj.sheer(string t, string s, int star, int amt);
+expStrObj.sheer(string s, int star, int amt);
 
 ```
 
 |VarName|Use|
 |-------|---|
-| t | the base string that is being sheered from |
 | s | the string receiving the sheered data |
 | star | int value indicate the index that the `sheer();` method should start at |
 | amt | int value representing how many characters from the starting position should be sheered |
