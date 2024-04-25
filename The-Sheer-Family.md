@@ -10,7 +10,6 @@ There are currently two functions within the sheer family:
 
 ***
 
-
 # `sheer()`
 
 `sheer();` removes designated characters from a string and adds them to another.
