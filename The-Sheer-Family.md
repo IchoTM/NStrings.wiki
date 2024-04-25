@@ -1,6 +1,6 @@
 # The Sheer Family of Functions!
 
-Functions within the Sheer are designed to move data from one expStr object to another. The conditions on what is moved depends on the function as they each have their own utility to offer.
+Functions within the sheer family are designed to move data from one expStr object to another. The conditions on what is moved depends on the function as they each have their own utility to offer.
 
 There are currently two functions within the sheer family:
 | name |
