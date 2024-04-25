@@ -1,4 +1,6 @@
-# The `sheer();` Function
+# The Sheer Family of Functions!
+
+# `sheer()`
 
 `sheer();` removes designated characters from a string and adds them to another.
 
