@@ -1,4 +1,17 @@
-# The `autoForm();` Function
+# The Format Family of Functions!
+
+Functions within the format family are designed to modify data within set parameters. 
+
+There is currently one function within the format family:
+
+| name |
+|------|
+| `autoForm()` |
+
+
+***
+
+# `autoForm();` 
 
 `autoForm()`, standing for automatic format, is useful to make any string follow general legality that is used in things like filenames. It removes all special characters completely and replaces spaces with underscores.
 
