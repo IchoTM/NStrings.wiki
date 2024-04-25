@@ -6,7 +6,7 @@ There are currently two functions within the sheer family:
 | name |
 |------|
 | `sheer()` |
-| `sheerUntilMarker();` |
+| `sheerUntilMarker()` |
 
 ***
 
@@ -55,7 +55,7 @@ int main()
 
 ***
 
-# `sheerUntilMarker();`
+# `sheerUntilMarker()`
 
 `sheerUntilMarker();` removes designated characters from a string and adds them to another using a marking character to indicate when the sheering should stop.
 
