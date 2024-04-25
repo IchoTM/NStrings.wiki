@@ -1,5 +1,10 @@
 # The Sheer Family of Functions!
 
+Functions within the Sheer are designed to move data from one expStr object to another. The conditions on what is moved depends on the function as they each have their own utility to offer.
+
+***
+
+
 # `sheer()`
 
 `sheer();` removes designated characters from a string and adds them to another.
@@ -36,6 +41,52 @@ int main()
    
    myStr.append("98749hello");
    myStr.sheer(save, 0, 5);
+   
+   std::cout << myStr << std::endl;
+   std::cout << save << std::endl;
+   return 0;
+}
+```
+
+***
+
+# `sheerUntilMarker();`
+
+`sheerUntilMarker();` removes designated characters from a string and adds them to another using a marking character to indicate when the sheering should stop.
+
+The syntax is:
+```c++
+
+expStrObj.sheerUntilMarker(string s, char m, int star, bool remMar);
+
+```
+
+|VarName|Use|
+|-------|---|
+| s | the string receiving the sheered data |
+| m | character meant to mark where the function should stop |
+| star | int value indicate the index that the `sheer();` method should start at |
+| remMar | bool value indicating if the marking character should be deleted after the sheer|
+
+### Example: 
+```c++
+#include "expStr.h"
+#include <iostream>
+
+/*The output of the code below:
+* hello
+* 98749                           
+*/
+
+using namesapce std;
+
+int main()
+{
+   expStr myStr;
+   expStr save;
+   
+   myStr.append("98749_hello");
+   myStr.sheerUntilMarker(save, '_', 0, true);
    
    std::cout << myStr << std::endl;
    std::cout << save << std::endl;
