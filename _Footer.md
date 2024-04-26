@@ -1,1 +1,1 @@
-Vectored Update pages coming soon
+Updated for Vectored!
