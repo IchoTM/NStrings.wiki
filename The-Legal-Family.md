@@ -66,3 +66,44 @@ int main()
    return 0;
 }
 ```
+***
+
+# `addLaw()` 
+
+
+`addLaw()` adds the specified character to `illegalChars`.
+
+The syntax is:
+```c++
+expStrObj.addLaw(char outlaw);
+```
+|VarName|Use|
+|-------|---|
+| outlaw | character to be added to illegalChars |
+
+### Example: 
+```c++
+#include "expStr.h"
+#include <iostream>
+
+using namesapce std;
+
+/* output:
+ * xampl
+ */
+
+int main()
+{
+   expStr myStr
+   myStr.append("example");
+   
+   myStr.addLaw('e');
+   myStr.autoForm(); //see autoForm() in Format Familly
+   cout << myStr;
+
+   return 0;
+}
+```
+
+***
+> Oh nyo, the west of this awticle is undew constwuction. Come back later 😸 !
