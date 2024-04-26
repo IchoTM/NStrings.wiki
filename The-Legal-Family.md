@@ -13,7 +13,7 @@ There is currently four functions within the legal family:
 
 ***
 
-# `baseLaw()` 
+## `baseLaw()` 
 
 
 `baseLaw()` populates sets illegalChars to very common characters that are illegal to have in things like file names.
@@ -68,7 +68,7 @@ int main()
 ```
 ***
 
-# `addLaw()` 
+## `addLaw()` 
 
 
 `addLaw()` adds the specified character to `illegalChars`.
@@ -106,7 +106,7 @@ int main()
 ```
 ***
 
-# `rmvLaw()` 
+## `rmvLaw()` 
 
 
 `rmvLaw()` removes the specified character to `illegalChars`.
@@ -145,7 +145,7 @@ int main()
 ```
 ***
 
-# `getLaws()` 
+## `getLaws()` 
 
 
 `getLaws()` prints all the current illegal characters of a `expStr` object to the console. It exists to be a form of sanity check to see what is marked as illegal.
