@@ -9,7 +9,7 @@ Methods are organized into families based on function to make documentation easi
 | Family Name | General Function |
 |-------------|------------------|
 | Sheer Family | Extract data from one expStr to another |
-| Format Family | Modify data to comply with preset rules |
+| [Format Family](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/The-Format-Family) | Modify data to comply with preset rules |
 | Legal Family | Modify the rules followed by the legal family|
 
 ## Planned additions to the wiki
