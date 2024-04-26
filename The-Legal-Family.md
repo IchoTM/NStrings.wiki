@@ -104,6 +104,77 @@ int main()
    return 0;
 }
 ```
-
 ***
-> Oh nyo, the west of this awticle is undew constwuction. Come back later 😸 !
+
+# `rmvLaw()` 
+
+
+`rmvLaw()` removes the specified character to `illegalChars`.
+
+The syntax is:
+```c++
+expStrObj.rmvLaw(char legal);
+```
+|VarName|Use|
+|-------|---|
+| legal | character to be removed to illegalChars |
+
+### Example: 
+```c++
+#include "expStr.h"
+#include <iostream>
+
+using namesapce std;
+
+/* output:
+ * @example
+ */
+
+int main()
+{
+   expStr myStr
+   myStr.append("@example!");
+   
+   myStr.baseLaw();
+   myStr.rmvLaw('@');
+   myStr.autoForm(); //see autoForm() in Format Familly
+   cout << myStr;
+
+   return 0;
+}
+```
+***
+
+# `getLaws()` 
+
+
+`getLaws()` prints all the current illegal characters of a `expStr` object to the console. It exists to be a form of sanity check to see what is marked as illegal.
+
+The syntax is:
+```c++
+expStrObj.getLaws();
+```
+_getLaws() takes no parameters_
+
+### Example: 
+```c++
+#include "expStr.h"
+#include <iostream>
+
+using namesapce std;
+
+/* output:
+ * Laws: e
+ */
+
+int main()
+{
+   expStr myStr
+   myStr.append("example");
+   
+   myStr.addLaw('e');
+   myStr.getLaws(); 
+
+   return 0;
+}
+```
