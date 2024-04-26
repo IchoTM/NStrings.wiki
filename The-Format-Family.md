@@ -11,7 +11,7 @@ There is currently one function within the format family:
 
 ***
 
-# `autoForm()` 
+## `autoForm()` 
 
 `autoForm()`, standing for automatic format, is useful to make any string follow general legality that is used in things like filenames. It removes all  characters that are marked in the private vector `illegalChars` and replaces spaces with underscores.
 
