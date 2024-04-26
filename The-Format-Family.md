@@ -13,7 +13,9 @@ There is currently one function within the format family:
 
 # `autoForm()` 
 
-`autoForm()`, standing for automatic format, is useful to make any string follow general legality that is used in things like filenames. It removes all special characters completely and replaces spaces with underscores.
+`autoForm()`, standing for automatic format, is useful to make any string follow general legality that is used in things like filenames. It removes all  characters that are marked in the private vector `illegalChars` and replaces spaces with underscores.
+
+> ! YOU MUST SET ILLEGALCHARS IN ORDER FOR AUTOFORM TO CHANGE ANYTHING OUT SIDE OF SPACES ! see [legal family](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/The-Legal-Family)
 
 The syntax is:
 ```c++
