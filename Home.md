@@ -11,6 +11,7 @@ Methods are organized into families based on function to make documentation easi
 | [Sheer Family](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/The-Sheer-Family) | Extract data from one expStr to another |
 | [Format Family](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/The-Format-Family) | Modify data to comply with preset rules |
 | [Legal Family](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/The-Legal-Family) | Modify the rules followed by the legal family|
+| [Division Family](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/The-Division-Family) | Parses strings based on preset or user given rules |
 
 (There are some exceptions for things that don't fit into families i.e. [Overloaded Operators](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/Overloaded-Operators))
 
