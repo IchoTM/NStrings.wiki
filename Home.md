@@ -22,8 +22,8 @@ Many planned updates are set for this wiki at certain times with the primary wal
 | Addition Name | Description | Planned Release Condition |
 |---------------|-------------|---------------------------|
 | Updates Page | Tracks Updates and defines differences | Alpha Release |
-| Setup Page | Guides installation | Alpha Release |
-| FAQ Page | Answers common and simple questions | Alpha Release |
+| Setup Page | Guides installation | Beta Release |
+| FAQ Page | Answers common and simple questions | Beta Release |
 | Thank you Page | Tributes any contributors<sup>1</sup> to this project before release | v1.0.0 Release |
 
 ***
