@@ -39,7 +39,7 @@ There is currently four functions within the legal family:
 | @ |
 | + |
 | ` | 
-| pipe (can't type it with markdown) |
+| \| |
 | = |
 
 The syntax is:
