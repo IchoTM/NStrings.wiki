@@ -17,7 +17,7 @@ There are currently two functions within the sheer family:
 The syntax is:
 ```c++
 
-expStrObj.sheer(string s, int star, int amt);
+nstringObj.sheer(string s, int star, int amt);
 
 ```
 
@@ -29,7 +29,7 @@ expStrObj.sheer(string s, int star, int amt);
 
 ### Example: 
 ```c++
-#include "expStr.h"
+#include "nstring.h"
 #include <iostream>
 
 /*output of the code below:
@@ -41,8 +41,8 @@ using namesapce std;
 
 int main()
 {
-   expStr myStr;
-   expStr save;
+   nstring myStr;
+   nstring save;
    
    myStr.append("98749hello");
    myStr.sheer(save, 0, 5);
@@ -62,7 +62,7 @@ int main()
 The syntax is:
 ```c++
 
-expStrObj.sheerUntilMarker(string s, char m, int star, bool remMar);
+nstringObj.sheerUntilMarker(string s, char m, int star, bool remMar);
 
 ```
 
@@ -75,7 +75,7 @@ expStrObj.sheerUntilMarker(string s, char m, int star, bool remMar);
 
 ### Example: 
 ```c++
-#include "expStr.h"
+#include "nstring.h"
 #include <iostream>
 
 /*The output of the code below:
@@ -87,8 +87,8 @@ using namesapce std;
 
 int main()
 {
-   expStr myStr;
-   expStr save;
+   nstring myStr;
+   nstring save;
    
    myStr.append("98749_hello");
    myStr.sheerUntilMarker(save, '_', 0, true);
