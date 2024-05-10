@@ -19,14 +19,14 @@ There is currently one function within the format family:
 
 The syntax is:
 ```c++
-expStrObj.autoForm();
+nstringObj.autoForm();
 ```
 
 _autoForm() takes no parameters._
 
 ### Example: 
 ```c++
-#include "expStr.h"
+#include "nstring.h"
 #include <iostream>
 
 /*The output of the code below:
@@ -37,7 +37,7 @@ using namesapce std;
 
 int main()
 {
-   expStr myStr
+   nstring myStr
    myStr.append("example File Name!!!");
    
    myStr.autoForm();
