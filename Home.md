@@ -19,12 +19,12 @@ Methods are organized into families based on function to make documentation easi
 
 Many planned updates are set for this wiki at certain times with the primary wall for these updates being the release of the Alpha version of this project which is the point when update indications will move from individual update names to proper version identifiers.
 
-| Addition Name | Description | Planned Release Condition |
-|---------------|-------------|---------------------------|
-| Updates Page | Tracks Updates and defines differences | Alpha Release |
-| Setup Page | Guides installation | Beta Release |
-| FAQ Page | Answers common and simple questions | Beta Release |
-| Thank you Page | Tributes any contributors<sup>1</sup> to this project before release | v1.0.0 Release |
+| Addition Name | Description | Planned Release Condition | Completed |
+|---------------|-------------|---------------------------|-----------|
+| Updates Page | Tracks Updates and defines differences | Alpha Release | ❌ |
+| Setup Page | Guides installation | Beta Release | ❌ |
+| FAQ Page | Answers common and simple questions | Beta Release | ❌ |
+| Thank you Page | Tributes any contributors<sup>1</sup> to this project before release | v1.0.0 Release | ❌ |
 
 ***
 contributors<sup>1</sup>: Anyone who contributes through discussions, issue posts, stars, or other notable method. 
