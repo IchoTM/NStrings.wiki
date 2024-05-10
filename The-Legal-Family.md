@@ -1,6 +1,6 @@
 # The Legal Family of Functions!
 
-Functions within the legal family are designed to set the rules used by the format family. Laws are individual to each expStr instance and need to be set for each instance as the default value for illegalChars is empty.
+Functions within the legal family are designed to set the rules used by the format family. Laws are individual to each nstring instance and need to be set for each instance as the default value for illegalChars is empty.
 
 There is currently four functions within the legal family:
 
@@ -44,21 +44,21 @@ There is currently four functions within the legal family:
 
 The syntax is:
 ```c++
-expStrObj.baseLaw();
+nstringObj.baseLaw();
 ```
 
 _baseLaw() takes no parameters._
 
 ### Example: 
 ```c++
-#include "expStr.h"
+#include "nstring.h"
 #include <iostream>
 
 using namesapce std;
 
 int main()
 {
-   expStr myStr
+   nstring myStr
    myStr.append("example");
    
    myStr.baseLaw();
@@ -75,7 +75,7 @@ int main()
 
 The syntax is:
 ```c++
-expStrObj.addLaw(char outlaw);
+nstringObj.addLaw(char outlaw);
 ```
 |VarName|Use|
 |-------|---|
@@ -83,7 +83,7 @@ expStrObj.addLaw(char outlaw);
 
 ### Example: 
 ```c++
-#include "expStr.h"
+#include "nstring.h"
 #include <iostream>
 
 using namesapce std;
@@ -94,7 +94,7 @@ using namesapce std;
 
 int main()
 {
-   expStr myStr
+   nstring myStr
    myStr.append("example");
    
    myStr.addLaw('e');
@@ -113,7 +113,7 @@ int main()
 
 The syntax is:
 ```c++
-expStrObj.rmvLaw(char legal);
+nstringObj.rmvLaw(char legal);
 ```
 |VarName|Use|
 |-------|---|
@@ -121,7 +121,7 @@ expStrObj.rmvLaw(char legal);
 
 ### Example: 
 ```c++
-#include "expStr.h"
+#include "nstring.h"
 #include <iostream>
 
 using namesapce std;
@@ -132,7 +132,7 @@ using namesapce std;
 
 int main()
 {
-   expStr myStr
+   nstring myStr
    myStr.append("@example!");
    
    myStr.baseLaw();
@@ -148,17 +148,17 @@ int main()
 ## `getLaws()` 
 
 
-`getLaws()` prints all the current illegal characters of a `expStr` object to the console. It exists to be a form of sanity check to see what is marked as illegal.
+`getLaws()` prints all the current illegal characters of a `nstring` object to the console. It exists to be a form of sanity check to see what is marked as illegal.
 
 The syntax is:
 ```c++
-expStrObj.getLaws();
+nstringObj.getLaws();
 ```
 _getLaws() takes no parameters_
 
 ### Example: 
 ```c++
-#include "expStr.h"
+#include "nstring.h"
 #include <iostream>
 
 using namesapce std;
@@ -169,7 +169,7 @@ using namesapce std;
 
 int main()
 {
-   expStr myStr
+   nstring myStr
    myStr.append("example");
    
    myStr.addLaw('e');
