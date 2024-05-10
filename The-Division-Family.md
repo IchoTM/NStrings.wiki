@@ -16,7 +16,7 @@ There are currently one function within the division family:
 The syntax is:
 ```c++
 
-expStrObj.divideByDelim(char delim, bool clear);
+nstringObj.divideByDelim(char delim, bool clear);
 
 ```
 
@@ -28,7 +28,7 @@ expStrObj.divideByDelim(char delim, bool clear);
 
 ### Example: 
 ```c++
-#include "expStr.h"
+#include "nstring.h"
 #include <iostream>
 
 /*The output of the code below:
@@ -40,8 +40,8 @@ using namesapce std;
 
 int main()
 {
-    expStr test;
-    vector<expStr> divd;
+    nstring test;
+    vector<nstring> divd;
     test = "280.039.459";
     divd = test.divideByDelim('.',false);
     cout << divd[0] << ' ' << divd[1] << ' ' << divd[2] << endl;
