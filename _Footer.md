@@ -1,1 +1,1 @@
-Updates for the Name Patch coming soon
+Updated for the name patch
