@@ -13,6 +13,12 @@ For **Major** updates see [What's new?](https://github.com/IchoTM/ExpandedString
 
 # Alpha Versions
 
+## v0.2.0 "Operative"
+v0.2.0 focuses on the expansion of overload operators aiming to include all functional operators need for string manipulation
+| Notable changes |
+|-----------------|
+| Several new operators added |
+| Existing operators modified |
 ## v0.1.1 "Name Patch"
 v0.1.1 serves as a very small patch changing the name of the class related to this project to something more readable.
 | Notable changes |
