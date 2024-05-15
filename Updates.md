@@ -11,18 +11,32 @@ For **Major** updates see [What's new?](https://github.com/IchoTM/ExpandedString
 
 ***
 
+# Beta Versions
+
+## v0.1.0-beta "Spring Cleaning"
+| Notable changes |
+|-----------------|
+| Source Files removed |
+| Move to a library System |
+
+v0.1.0-beta is a huge change for this repository. Source files have been replaced with a .h and .lib files. Instructions on the use of these files coming soon! 😸
+
 # Alpha Versions
 
-## v0.2.0 "Operative"
-v0.2.0 focuses on the expansion of overload operators aiming to include all functional operators need for string manipulation
+## v0.2.0-alpha "Operative"
 | Notable changes |
 |-----------------|
 | Several new operators added |
 | Existing operators modified |
-## v0.1.1 "Name Patch"
-v0.1.1 serves as a very small patch changing the name of the class related to this project to something more readable.
+
+v0.2.0-alpha focuses on the expansion of overload operators aiming to include all functional operators need for string manipulation.
+
+## v0.1.1-alpha "Name Patch"
 | Notable changes |
 |-----------------|
 | expStr changed to nstring |
-## v0.1.0 "Initial"
+
+v0.1.1-alpha serves as a very small patch changing the name of the class related to this project to something more readable.
+
+## v0.1.0-alpha "Initial"
 A starting place. There isn't any changes to make note of because there is nothing earlier than this! 😺 
