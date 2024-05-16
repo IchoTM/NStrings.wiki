@@ -23,7 +23,7 @@ Many planned updates are set for this wiki at certain times with the primary wal
 |---------------|-------------|---------------------------|-----------|
 | [Updates Page](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/Updates) | Tracks Updates and defines differences | Alpha Release | ✅ |
 | [Setup Page](https://github.com/IchoTM/ExpandedStrings_for_CPP/wiki/Setup) | Guides installation | Beta Release | ✅ |
-| FAQ Page | Answers common and simple questions | Beta Release | ❌ |
+| FAQ Page | Answers common and simple questions | N/A | ❌ |
 | Thank you Page | Tributes any contributors<sup>1</sup> to this project before release | v1.0.0 Release | ❌ |
 
 ***
