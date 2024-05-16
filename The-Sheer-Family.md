@@ -46,8 +46,8 @@ int main()
    myStr.append("98749hello");
    save = myStr.sheer(0, 5);
    
-   cout << myStr << std::endl;
-   cout << save << std::endl;
+   cout << myStr << endl;
+   cout << save << endl;
    return 0;
 }
 ```
@@ -68,7 +68,7 @@ nstring1 = nstring2.sheerUntilMarker(char m, int star, bool remMar);
 |VarName|Use|
 |-------|---|
 | m | character meant to mark where the function should stop |
-| star | int value indicate the index that the `sheer();` method should start at |
+| star | int value indicate the index that the method should start at |
 | remMar | bool value indicating if the marking character should be deleted after the sheer|
 
 ### Example: 
@@ -91,8 +91,8 @@ int main()
    myStr.append("98749_hello");
    save = myStr.sheerUntilMarker('_', 0, true);
    
-   cout << myStr << std::endl;
-   cout << save << std::endl;
+   cout << myStr << endl;
+   cout << save << endl;
    return 0;
 }
 ```
