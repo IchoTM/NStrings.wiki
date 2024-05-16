@@ -1,4 +1,4 @@
-# Welcome to the Expanded Strings wiki!
+# Welcome to the NStrings wiki!
 
 This is my attempt on having decent documentation to go with my code. If you have any suggestions on any revisions to this wiki please put it in issues under the `Documentation` tag. I will try to keep this wiki as up-to-date as possible as features are revised / added.
 
