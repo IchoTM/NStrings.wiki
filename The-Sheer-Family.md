@@ -17,13 +17,12 @@ There are currently two functions within the sheer family:
 The syntax is:
 ```c++
 
-nstringObj.sheer(string s, int star, int amt);
+nstring1 = nstring2.sheer(int star, int amt);
 
 ```
 
 |VarName|Use|
 |-------|---|
-| s | the string receiving the sheered data |
 | star | int value indicate the index that the `sheer();` method should start at |
 | amt | int value representing how many characters from the starting position should be sheered |
 
@@ -45,10 +44,10 @@ int main()
    nstring save;
    
    myStr.append("98749hello");
-   myStr.sheer(save, 0, 5);
+   save = myStr.sheer(0, 5);
    
-   std::cout << myStr << std::endl;
-   std::cout << save << std::endl;
+   cout << myStr << std::endl;
+   cout << save << std::endl;
    return 0;
 }
 ```
@@ -62,13 +61,12 @@ int main()
 The syntax is:
 ```c++
 
-nstringObj.sheerUntilMarker(string s, char m, int star, bool remMar);
+nstring1 = nstring2.sheerUntilMarker(char m, int star, bool remMar);
 
 ```
 
 |VarName|Use|
 |-------|---|
-| s | the string receiving the sheered data |
 | m | character meant to mark where the function should stop |
 | star | int value indicate the index that the `sheer();` method should start at |
 | remMar | bool value indicating if the marking character should be deleted after the sheer|
@@ -91,10 +89,10 @@ int main()
    nstring save;
    
    myStr.append("98749_hello");
-   myStr.sheerUntilMarker(save, '_', 0, true);
+   save = myStr.sheerUntilMarker('_', 0, true);
    
-   std::cout << myStr << std::endl;
-   std::cout << save << std::endl;
+   cout << myStr << std::endl;
+   cout << save << std::endl;
    return 0;
 }
 ```
