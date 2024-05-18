@@ -6,7 +6,7 @@ There are currently two functions within the sheer family:
 | name |
 |------|
 | `sheer()` |
-| `sheerUntilMarker()` |
+| `sheerUntilDelim()` |
 
 ***
 
@@ -54,14 +54,14 @@ int main()
 
 ***
 
-## `sheerUntilMarker()`
+## `sheerUntilDelim()`
 
-`sheerUntilMarker();` removes designated characters from a string and adds them to another using a marking character to indicate when the sheering should stop.
+`sheerUntilDelim();` removes designated characters from a string and adds them to another using a marking character to indicate when the sheering should stop.
 
 The syntax is:
 ```c++
 
-nstring1 = nstring2.sheerUntilMarker(char m, int star, bool remMar);
+nstring1 = nstring2.sheerUntilDelim(char m, int star, bool remMar);
 
 ```
 
@@ -89,7 +89,7 @@ int main()
    nstring save;
    
    myStr.append("98749_hello");
-   save = myStr.sheerUntilMarker('_', 0, true);
+   save = myStr.sheerUntilDelim('_', 0, true);
    
    cout << myStr << endl;
    cout << save << endl;
