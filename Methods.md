@@ -293,7 +293,6 @@ int main()
 
 ## `getLaws()` 
 
-
 `getLaws()` prints all the current illegal characters of a `nstring` object to the console. It exists to be a form of sanity check to see what is marked as illegal.
 
 The syntax is:
@@ -324,3 +323,16 @@ int main()
    return 0;
 }
 ```
+***
+
+## `has()`
+
+`has()` returns a bool that is true or false depending on if the calling object has the target character.
+
+The syntax is:
+```c++
+nstringObj.has(char target);
+```
+|VarName|Use|
+|-------|---|
+| target | character that each character in the calling object will be compared to |
