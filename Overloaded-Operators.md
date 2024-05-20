@@ -1,4 +1,4 @@
-# Overloaded Operators!
+# Overloaded Operators
 
 Just simple overloaded operators in order to make life easier.
 
