@@ -12,6 +12,8 @@ Below is every new method added with NStrings.
 | `addLaw()` |
 | `rmvLaw()` |
 | `getLaws()` |
+| `has()` |
+| `howMany()` |
 
 ***
 
@@ -336,3 +338,60 @@ nstringObj.has(char target);
 |VarName|Use|
 |-------|---|
 | target | character that each character in the calling object will be compared to |
+
+### Example: 
+```c++
+#include "nstring.h"
+#include <iostream>
+
+using namesapce std;
+
+/* output:
+ * True
+ */
+
+int main()
+{
+   nstring myStr
+   myStr.append("example");
+   
+   cout << myStr.has('e');
+
+   return 0;
+}
+```
+***
+
+## `howMany()`
+
+`howMany()` returns an int that is depending on how many of the target character the calling object has.
+
+The syntax is:
+```c++
+nstringObj.howMany(char target);
+```
+|VarName|Use|
+|-------|---|
+| target | character that each character in the calling object will be compared to |
+
+### Example: 
+```c++
+#include "nstring.h"
+#include <iostream>
+
+using namesapce std;
+
+/* output:
+ * 2
+ */
+
+int main()
+{
+   nstring myStr
+   myStr.append("example");
+   
+   cout << myStr.howMany('e');
+
+   return 0;
+}
+```
