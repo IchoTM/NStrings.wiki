@@ -2,18 +2,18 @@
 
 Below is every new method added with NStrings.
 
-| Method Name |
-|-------------|
-| `sheer()` |
-| `sheerUntilDelim()` |
-| `autoForm()` |
-| `divideByDelim()` |
-| `baseLaw()` |
-| `addLaw()` |
-| `rmvLaw()` |
-| `getLaws()` |
-| `has()` |
-| `howMany()` |
+| Method Name | Short Explanation |
+|-------------|-------------------|
+| `sheer()` | Cuts a set amount data from one string and saves it to another |
+| `sheerUntilDelim()` | Cuts all data before set delimiter from one string and saves it to another|
+| `autoForm()` | Removes marked characters and replaces spaces with underscores |
+| `divideByDelim()` | Breaks up a string into a vector using a set delimiter |
+| `baseLaw()` | Sets a basic rule set for AutoForm |
+| `addLaw()` | Adds a charecter to the ruleset used by AutoForm to be removed |
+| `rmvLaw()` | Removes a charecter to the ruleset used by AutoForm |
+| `getLaws()` | Prints the ruleset used by AutoForm to console |
+| `has()` | Returns true or false if a string contains a specific charecter |
+| `howMany()` | Returns an int of how many of a specific charecter a string has |
 
 ***
 
