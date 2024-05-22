@@ -30,7 +30,7 @@ v0.1.0-beta is a huge change for this repository. Source files have been replace
 
 # Alpha Versions
 > All Alpha versions are Deprecated as of 24/5/24 and are no longer supported
-## v0.2.0-alpha "Operative" **(DEPRECATED)**
+## v0.2.0-alpha "Operative" _**(DEPRECATED)**_
 | Notable changes |
 |-----------------|
 | Several new operators added |
@@ -38,12 +38,12 @@ v0.1.0-beta is a huge change for this repository. Source files have been replace
 
 v0.2.0-alpha focuses on the expansion of overload operators aiming to include all functional operators need for string manipulation.
 
-## v0.1.1-alpha PATCH **(DEPRECATED)**
+## v0.1.1-alpha PATCH _**(DEPRECATED)**_
 | Notable changes |
 |-----------------|
 | expStr changed to nstring |
 
 v0.1.1-alpha serves as a very small patch changing the name of the class related to this project to something more readable.
 
-## v0.1.0-alpha "Initial" **(DEPRECATED)**
+## v0.1.0-alpha "Initial" _**(DEPRECATED)**_
 A starting place. There isn't any changes to make note of because there is nothing earlier than this! 😺 
